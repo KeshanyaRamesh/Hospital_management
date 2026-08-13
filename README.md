@@ -1,16 +1,91 @@
-# React + Vite
+# MediCare - Healthcare Appointment System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive healthcare appointment management web application built with React.js. MediCare allows users to explore doctors, view doctor profiles, book appointments, and manage their appointments through a simple and user-friendly interface.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Coming soon...
 
-## React Compiler
+## 📌 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+MediCare is designed to provide a convenient digital platform for patients to find healthcare specialists and schedule appointments.
 
-## Expanding the ESLint configuration
+The project focuses on building a professional multi-page React application with responsive UI, reusable components, client-side routing, and local data management.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+### 👤 Authentication
+- User Registration
+- User Login
+- Logout with confirmation
+- User profile
+- Login state management
+
+### 👨‍⚕️ Doctor Management
+- Browse available doctors
+- Search doctors by name
+- Filter doctors by specialization
+- View detailed doctor profiles
+- Doctor availability status
+- Doctor experience, rating, and patient information
+- Consultation fee display
+
+### 📅 Appointment Management
+- Select a doctor
+- Select appointment date
+- Select appointment time
+- Add reason for visit
+- Consultation fee summary
+- Appointment confirmation
+- View booked appointments
+- Appointment status management
+
+### 📊 Dashboard
+- Overview of user appointments
+- Appointment statistics
+- Quick access to important sections
+
+### 🎨 UI/UX
+- Modern healthcare-focused design
+- Responsive layout
+- Mobile-friendly interface
+- Consistent color scheme
+- Interactive buttons and cards
+- Hover and transition effects
+- Clean navigation
+- User-friendly forms
+- Success and error feedback messages
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- React Router
+- Tailwind CSS
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
+
+## 📂 Project Structure
+
+```text
+healthcare-appointment-system/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── utils/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
